@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TmodLoader Android</string>
+    <string name="welcome_message">TmodLoader Android starter</string>
+    <string name="subtitle_message">This is a base app shell ready for Android-specific features.</string>
+</resources>
